@@ -18,6 +18,7 @@ repository is upstream.
 |---|---|---|
 | csCMake presets | `CMakePresets.json`, `csCMakeProjectSetup.json` (csCMake presets, level 3): macOS deployment target 13.3, recorded in the installed package | Built with the csCMake presets on every platform of the matrix; 13.3: the floating-point `std::to_chars` of Apple's libc++ |
 | Tests: format-impl-test not with Xcode | `test/CMakeLists.txt` | `FMT_ASSERT` is defined twice in that test executable; Xcode's linker keeps the aborting one (details in the commit). A candidate for upstream |
+| `run-msbuild.bat` in the build folder | `CMakeLists.txt` | With a Visual Studio generator fmt writes it in its source folder: a build leaves the checkout changed, refused in a release |
 | this folder | `cscosine/README.md`, `CHANGELOG.md` | Where the fork comes from, what we change, why |
 
 Upstream's `.github/` stays as it is: GitHub Actions is disabled on this repository.

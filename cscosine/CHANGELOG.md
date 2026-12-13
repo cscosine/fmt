@@ -4,6 +4,7 @@
 
 - Our changes as a clean stack on upstream `12.2.1`: the csCMake presets, the Xcode test fix. The build is the same as
   cs.1.
+- `run-msbuild.bat` (Visual Studio generators) written in the build folder, no longer in the source.
 - Upstream's `.github/` and `.gitignore` back as they are (Actions disabled on the repository instead).
 - `cscosine/README.md`, this file.
 
